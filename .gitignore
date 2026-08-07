@@ -1,0 +1,42 @@
+# Source data (671 MB) and clipped/filtered intermediates (42 MB).
+# Too large for the repo, and publicly re-downloadable from the sources
+# listed in README.md.
+#
+# EXCEPTIONS, ~2 MB in total: the small layers that qgis/fnp_hqextrem.qgz
+# references. Without them the published project opens with three broken
+# layers, which is worse than not publishing it at all. Note the `dir/*`
+# form: git cannot re-include a file whose parent directory is excluded
+# with the `dir/` form, so the negations below would silently do nothing.
+data/raw/*
+!data/raw/Stadtteil/
+data/raw/Stadtteil/*
+!data/raw/Stadtteil/Stadtteil.shp
+!data/raw/Stadtteil/Stadtteil.shx
+!data/raw/Stadtteil/Stadtteil.dbf
+!data/raw/Stadtteil/Stadtteil.prj
+!data/raw/Stadtteil/Stadtteil.cpg
+
+data/processed/*
+!data/processed/FNP_Bauflaechen.gpkg
+!data/processed/Rhein_K.gpkg
+
+# Internal English review copy, not for submission, not for publication
+output/arbeitsprobe_en.*
+
+# Internal planning document, not for publication
+PLAN.md
+
+# Build intermediate, source of truth is output/arbeitsprobe.pdf
+output/arbeitsprobe.html
+
+# OS / QGIS junk
+.DS_Store
+*.qgz~
+.qgis-journal
+
+# Editor/tool backup files
+*.bak
+
+# Python bytecode cache
+__pycache__/
+*.pyc
