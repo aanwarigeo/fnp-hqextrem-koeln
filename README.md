@@ -1,8 +1,8 @@
 # FNP-Bauflächen im Hochwasserrisikobereich – Köln
 
-Digitale Raumanalyse als Arbeitsprobe zur Bewerbung bei der Stadt Köln,
-Stadtplanungsamt, Stelle „Planer\*in (m/w/d) im Bereich Flächennutzungsplan
-(FNP) und GIS“.
+Digitale Raumanalyse auf FNP-Ebene, gerechnet auf offenen Daten der Stadt Köln und des Landes NRW. Erster Teil der Reihe „Hazard Maps for German Municipalities": offene Daten, reproduzierbare Methode, eine Frage pro Analyse.
+
+Diese Auswertung ist keine Bewertung der Arbeit des Stadtplanungsamts der Stadt Köln.
 
 ## Kontext
 
