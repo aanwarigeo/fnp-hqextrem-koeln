@@ -1,7 +1,7 @@
 # Scripts
 
 The core analytical pipeline behind this analysis, as PyQGIS scripts. Each
-one maps to a step in the Methodik section of `output/arbeitsprobe.pdf`.
+one maps to a step in the Methodik section of `output/bericht.pdf`.
 
 Scoped deliberately to the analysis itself. Loading and verifying source
 data, extracting the Rhine for cartography, and the final map styling and
@@ -57,6 +57,6 @@ not meant to be run directly.
 - **Extracting the Rhine polygon from OpenStreetMap.** Cartographic
   context for the map, not part of the Risikolücke calculation itself.
 - **Map styling and print layout.** The published map (`output/Map.png`,
-  embedded in `output/arbeitsprobe.pdf`) was styled and laid out in the QGIS
+  embedded in `output/bericht.pdf`) was styled and laid out in the QGIS
   GUI (Layout Designer), the normal, appropriate tool for that kind of
   pixel-level cartographic work.

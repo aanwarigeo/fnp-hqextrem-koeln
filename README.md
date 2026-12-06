@@ -4,14 +4,6 @@ Digitale Raumanalyse auf FNP-Ebene, gerechnet auf offenen Daten der Stadt Köln 
 
 Diese Auswertung ist keine Bewertung der Arbeit des Stadtplanungsamts der Stadt Köln.
 
-## Kontext
-
-Die Stellenausschreibung fragt nach digitalen Standort- und Raumanalysen auf
-FNP-Ebene sowie nach Kenntnissen in GIS, ArcGIS, QGIS und PostgreSQL. Dieses
-Repository zeigt eine solche Analyse auf öffentlichen Kölner Daten, als
-Nachweis der Methode. Es ist keine Bewertung der Arbeit des
-Stadtplanungsamts.
-
 ## Fragestellung
 
 Wie viel Baufläche weist der Flächennutzungsplan der Stadt Köln im
@@ -35,7 +27,7 @@ außerhalb des HQ100-Bereichs. Das sind rund 15 % aller
 vor Rodenkirchen und Mülheim. Fast alle betroffenen Stadtteile liegen direkt
 am Rhein.
 
-Details, Methodik und Einschränkungen: [`output/arbeitsprobe.pdf`](output/arbeitsprobe.pdf).
+Details, Methodik und Einschränkungen: [`output/bericht.pdf`](output/bericht.pdf).
 
 ## Karte
 
@@ -66,7 +58,7 @@ Abgrenzung steht in [`scripts/README.md`](scripts/README.md).
 4. Risikolücke den Stadtteilen räumlich zugeordnet, Hektar je Stadtteil berechnet ([`scripts/04_aggregate_stadtteile.py`](scripts/04_aggregate_stadtteile.py)).
 
 Vollständige Methodik inkl. Einschränkungen (Bestandsschutz, laufende
-B-Plan-Änderungen, Starkregen): [`output/arbeitsprobe.pdf`](output/arbeitsprobe.pdf).
+B-Plan-Änderungen, Starkregen): [`output/bericht.pdf`](output/bericht.pdf).
 
 ## Repo-Struktur
 
@@ -77,8 +69,8 @@ B-Plan-Änderungen, Starkregen): [`output/arbeitsprobe.pdf`](output/arbeitsprobe
 │   └── fnp_hqextrem.qgz            QGIS-Projekt (Layer, Stile, Kartenlayout)
 ├── output/
 │   ├── tabelle_risikoluecke.csv    Risikolücke in ha, je Stadtteil (86 Zeilen)
-│   ├── arbeitsprobe.pdf            Arbeitsprobe, 4 Seiten (finales Dokument, inkl. Karte)
-│   ├── Map.png                     Kartenbild (Karte1), eingebettet in arbeitsprobe.pdf
+│   ├── bericht.pdf                 Bericht, 4 Seiten (finales Dokument, inkl. Karte)
+│   ├── Map.png                     Kartenbild (Karte1), eingebettet in bericht.pdf
 │   └── *.gpkg                      Analyseergebnisse (Verschnitt, Differenz)
 ├── data/
 │   ├── raw/Stadtteil/              Stadtteilgrenzen (Shapefile), vom QGIS-Projekt genutzt
